@@ -4,7 +4,7 @@ Your local YouTube playlist cockpit — curate playlists, play them in a dedicat
 
 **[Download the latest installer →](https://github.com/dgrantfbb/SoundFlow-Releases/releases/latest)**
 
-> **Source code is not published here.** This repository hosts Windows installers, release notes, and product docs only.
+> **Source code is not published here.** This repository hosts Windows/macOS installers, release notes, and product docs only.
 
 ---
 
@@ -28,7 +28,7 @@ Playback is **YouTube-centric** (embeds). Audio is not re-streamed through a ser
 
 ## How the player works
 
-1. **Install & launch** SoundFlow on Windows.
+1. **Install & launch** SoundFlow on Windows or macOS.
 2. **Create or open a playlist** from the player UI.
 3. **Add tracks** — drop a YouTube URL onto the app, use Suggestions / YouTube search (desktop), or the Chrome extension.
 4. **Play** — the stage shows the current video; the footer is transport (play, pause, next, shuffle, repeat, volume, theme, remote, voice).
@@ -38,20 +38,23 @@ Data lives under your user profile (`soundflow.db`). Closing the app keeps your 
 
 ### First-run checklist
 
-1. Allow the app through Windows if prompted.
+1. Allow the app through Windows / macOS if prompted (Gatekeeper / SmartScreen).
 2. Create a playlist and add at least one YouTube link.
 3. Optional: open **Config** for AI base URL, backup, and database tools.
-4. Optional: enable the **microphone** in the player footer for voice.
+4. Optional: enable the **microphone** in the player footer for voice (System Settings → Microphone on macOS).
 
 ---
 
 ## Download
 
-See **[Releases](https://github.com/dgrantfbb/SoundFlow-Releases/releases/latest)** for the latest Windows installer (`.exe`).
+See **[Releases](https://github.com/dgrantfbb/SoundFlow-Releases/releases/latest)** for the latest installers:
+
+- **Windows:** `SoundFlow-Setup-*.exe`
+- **macOS:** `SoundFlow-*.dmg`
 
 ### System requirements
 
-- **Windows 10/11 (64-bit)** for the published `.exe`
+- **Windows 10/11 (64-bit)** for the published `.exe`, or **macOS** for the published `.dmg`
 - Network access for YouTube playback
 - Microphone permission if you use voice
 - Optional: a local OpenAI-compatible server (LM Studio, Ollama, etc.) for AI / NLU
@@ -183,7 +186,7 @@ Remote cloud LLM hosts are not required; NLU is restricted to localhost for priv
 
 ## Updates
 
-Download newer installers from [Releases](https://github.com/dgrantfbb/SoundFlow-Releases/releases/latest). Windows builds may also publish `latest.yml` for electron-updater-style feeds when configured.
+Download newer installers from [Releases](https://github.com/dgrantfbb/SoundFlow-Releases/releases/latest). Releases may also publish `latest.yml` (Windows) and `latest-mac.yml` (macOS) for electron-updater-style feeds when configured.
 
 ---
 
